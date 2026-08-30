@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Hi, I'm Levente Csőke
 
-<!--
-**tardigrde/tardigrde** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps/SRE engineer from Budapest 🇭🇺 — building agentic tools, board games, and data pipelines.
 
-Here are some ideas to get you started:
+## 🚀 Active Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Visibility | Language | Description |
+| --- | --- | --- | --- |
+| [obsidian-agentic-chat](https://github.com/tardigrde/obsidian-agentic-chat) | 🌐 public | 🟦 TypeScript | Agent-led AI chat in the Obsidian sidebar |
+| [apps](https://github.com/tardigrde/apps) | 🔒 private | 🟦 TypeScript | Catan & Azul board game web apps |
+| [vizitura-terkep](https://github.com/tardigrde/vizitura-terkep) | 🔒 private | 🟦 TypeScript | Water map app (rebrand → clawdy.hu) |
+| [openclaw-prod](https://github.com/tardigrde/openclaw-prod) | 🔒 private | 🐚 Shell | Prod host infra: composio, opencode, node 24 |
+| [family-finance](https://github.com/tardigrde/family-finance) | 🔒 private | 🐍 Python | Family finance tracking & planning |
+| [my-data](https://github.com/tardigrde/my-data) | 🔒 private | 🐍 Python · 🐚 Shell | Data backup chain to GCS (rclone crypt) |
+
+## 📫 Contact
+
+- GitHub: [@tardigrde](https://github.com/tardigrde)
