@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Levente Csőke
 
-Senior DevOps Engineer from Budapest 🇭🇺 — building agentic tools, board games, and data pipelines.
+Senior DevOps Engineer from Budapest 🇭🇺 — building agentic tools, GCP utilities, etc. More repos to be published.
 
 ## 🚀 Active Projects
 
